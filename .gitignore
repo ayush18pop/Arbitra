@@ -1,0 +1,56 @@
+# ======================
+# General
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Node / JS
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.local
+.env.*.local
+
+# ======================
+# Next.js
+# ======================
+.next/
+out/
+
+# ======================
+# TypeScript
+# ======================
+*.tsbuildinfo
+
+# ======================
+# Foundry
+# ======================
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Temporary files
+# ======================
+tmp/
