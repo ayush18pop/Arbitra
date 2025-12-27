@@ -37,6 +37,7 @@ out/
 contracts/out/
 contracts/cache/
 contracts/broadcast/
+contracts/lib/
 
 # ======================
 # Logs
